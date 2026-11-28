@@ -1,17 +1,17 @@
 {
   "files": [
     {
-      "enc": "bot.2026-11-28-dev1.js.enc",
+      "enc": "bot.2026-11-28-dev2.js.enc",
       "name": "bot.js",
-      "sha256": "9d7eda27c4294a37bc99cc75cb14e9d6179809f546dd1cb06bee6dceb4e346ac"
+      "sha256": "ae1b32fbe7b84c41f314e2501f04b293d466255f8080039fc8e91cc04b302d4e"
     },
     {
-      "enc": "index.2026-11-28-dev1.html.enc",
+      "enc": "index.2026-11-28-dev2.html.enc",
       "name": "index.html",
-      "sha256": "9dfd93f3da230a94ab37f3af4dd1b3254485414170cf6d4dedad42754629bab2"
+      "sha256": "498b8fd6c86c3b5e90e2327d79d5705a3f7c7f5508078650cb2aac53c73da350"
     }
   ],
-  "notes": "DEV ONLY Version 1",
+  "notes": "DEV ONLY: Ports 4000/4001/4002",
   "v": 1,
-  "version": "2026-11-28-dev1"
+  "version": "2026-11-28-dev2"
 }
