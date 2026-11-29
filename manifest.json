@@ -1,17 +1,17 @@
 {
   "files": [
     {
-      "enc": "bot.2026-11-28-dev3.js.enc",
+      "enc": "bot.2026-11-29-dev1.js.enc",
       "name": "bot.js",
-      "sha256": "e8fe93a75050954f68630d08607b8cdef5a0d0d1c34c731eea38e61a7df658b5"
+      "sha256": "b644141f993e3b7feea227f0d1cf4d6fcdfd80ed7cccf2078196da16ec5b3b95"
     },
     {
-      "enc": "index.2026-11-28-dev3.html.enc",
+      "enc": "index.2026-11-29-dev1.html.enc",
       "name": "index.html",
-      "sha256": "dc3b6eae775d7b98de4ecf9540b4289ccb484ee1062bbe9a82934000b5776db0"
+      "sha256": "32dd3bf37df4877029baa0a1bb21e42660c030341f18f4e29354d4369123210a"
     }
   ],
-  "notes": "DEV ONLY: Logo überall",
+  "notes": "DEV ONLY: neues Warn-Logo + Warnbalken überall",
   "v": 1,
-  "version": "2026-11-28-dev3"
+  "version": "2026-11-29-dev1"
 }
