@@ -1,17 +1,17 @@
 {
   "files": [
     {
-      "enc": "bot.2026-11-29-dev1.js.enc",
+      "enc": "bot.2026-11-29-dev2.js.enc",
       "name": "bot.js",
-      "sha256": "b644141f993e3b7feea227f0d1cf4d6fcdfd80ed7cccf2078196da16ec5b3b95"
+      "sha256": "a10090cb3acb8e48ffbe52cf774a2d5adbd99a47d6caca88be5b727e9c4d384d"
     },
     {
-      "enc": "index.2026-11-29-dev1.html.enc",
+      "enc": "index.2026-11-29-dev2.html.enc",
       "name": "index.html",
       "sha256": "32dd3bf37df4877029baa0a1bb21e42660c030341f18f4e29354d4369123210a"
     }
   ],
-  "notes": "DEV ONLY: neues Warn-Logo + Warnbalken überall",
+  "notes": "Fix: unlesbare Server-Pakete (script_debug_drawer) trennen den Bot nicht mehr",
   "v": 1,
-  "version": "2026-11-29-dev1"
+  "version": "2026-11-29-dev2"
 }
